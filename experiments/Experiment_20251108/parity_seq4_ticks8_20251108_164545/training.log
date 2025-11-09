@@ -1,0 +1,49 @@
+2025-11-08 16:45:45,523 - Testbed - INFO - Initializing Testbed for task: parity
+2025-11-08 16:45:45,529 - Testbed - INFO - Model initialized with 9713 parameters
+2025-11-08 16:45:45,529 - Testbed - INFO - Output directory: experiments/Experiment_20251108/parity_seq4_ticks8_20251108_164545\
+2025-11-08 16:45:46,697 - Testbed - INFO - 
+Gen 0 - Top 10 Archetypes by Avg Reward:
+2025-11-08 16:45:46,698 - Testbed - INFO -   1. adaptive_light-standard-normal: -3.851413 (n=64)
+2025-11-08 16:45:46,711 - Testbed - INFO - Gen 0: Loss 3.8514, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.00, Avg noise 0.0500, Noise mult 1.000
+2025-11-08 16:46:50,399 - Testbed - INFO - Gen 49: Loss 2.3633, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0253, Noise mult 1.000
+2025-11-08 16:48:06,210 - Testbed - INFO - Gen 99: Loss 1.6594, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0263, Noise mult 1.000
+2025-11-08 16:48:08,070 - Testbed - INFO - 
+Gen 100 - Top 10 Archetypes by Avg Reward:
+2025-11-08 16:48:08,070 - Testbed - INFO -   1. adaptive_light-standard-normal: -1.622349 (n=64)
+2025-11-08 16:49:32,276 - Testbed - INFO - Gen 149: Loss 1.2585, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0380, Noise mult 1.000
+2025-11-08 16:50:58,833 - Testbed - INFO - Gen 199: Loss 0.7580, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0500, Noise mult 1.000
+2025-11-08 16:51:00,500 - Testbed - INFO - 
+Gen 200 - Top 10 Archetypes by Avg Reward:
+2025-11-08 16:51:00,501 - Testbed - INFO -   1. adaptive_light-standard-normal: -0.772545 (n=64)
+2025-11-08 16:52:23,604 - Testbed - INFO - Gen 249: Loss 0.6928, Ticks 8, Seq Len 4, Kept frac 1.00, Damp frac 0.50, Avg noise 0.0455, Noise mult 1.000
+2025-11-08 16:53:47,217 - Testbed - INFO - Gen 299: Loss 0.6370, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0208, Noise mult 1.000
+2025-11-08 16:53:48,814 - Testbed - INFO - 
+Gen 300 - Top 10 Archetypes by Avg Reward:
+2025-11-08 16:53:48,814 - Testbed - INFO -   1. adaptive_light-standard-normal: -0.627683 (n=64)
+2025-11-08 16:55:11,487 - Testbed - INFO - Gen 349: Loss 0.5630, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0115, Noise mult 1.000
+2025-11-08 16:56:38,663 - Testbed - INFO - Gen 399: Loss 0.4864, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0107, Noise mult 1.000
+2025-11-08 16:56:40,314 - Testbed - INFO - 
+Gen 400 - Top 10 Archetypes by Avg Reward:
+2025-11-08 16:56:40,314 - Testbed - INFO -   1. adaptive_light-standard-normal: -0.494584 (n=64)
+2025-11-08 16:58:06,667 - Testbed - INFO - Gen 449: Loss 0.4504, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0101, Noise mult 1.000
+2025-11-08 16:59:35,022 - Testbed - INFO - Gen 499: Loss 0.4105, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0096, Noise mult 1.000
+2025-11-08 16:59:36,681 - Testbed - INFO - 
+Gen 500 - Top 10 Archetypes by Avg Reward:
+2025-11-08 16:59:36,681 - Testbed - INFO -   1. adaptive_light-standard-normal: -0.436309 (n=64)
+2025-11-08 17:01:02,239 - Testbed - INFO - Gen 549: Loss 0.3557, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0090, Noise mult 1.000
+2025-11-08 17:02:29,309 - Testbed - INFO - Gen 599: Loss 0.2936, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0083, Noise mult 1.000
+2025-11-08 17:02:30,977 - Testbed - INFO - 
+Gen 600 - Top 10 Archetypes by Avg Reward:
+2025-11-08 17:02:30,977 - Testbed - INFO -   1. adaptive_light-standard-normal: -0.302593 (n=64)
+2025-11-08 17:03:55,585 - Testbed - INFO - Gen 649: Loss 0.1690, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0065, Noise mult 1.000
+2025-11-08 17:05:21,891 - Testbed - INFO - Gen 699: Loss 0.0663, Ticks 8, Seq Len 4, Kept frac 1.00, Damp frac 0.50, Avg noise 0.0045, Noise mult 1.000
+2025-11-08 17:05:23,742 - Testbed - INFO - 
+Gen 700 - Top 10 Archetypes by Avg Reward:
+2025-11-08 17:05:23,743 - Testbed - INFO -   1. adaptive_light-standard-normal: -0.053284 (n=64)
+2025-11-08 17:06:49,503 - Testbed - INFO - Gen 749: Loss 0.0439, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0047, Noise mult 1.000
+2025-11-08 17:08:16,352 - Testbed - INFO - Gen 799: Loss 0.0413, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0041, Noise mult 1.000
+2025-11-08 17:08:18,019 - Testbed - INFO - 
+Gen 800 - Top 10 Archetypes by Avg Reward:
+2025-11-08 17:08:18,019 - Testbed - INFO -   1. adaptive_light-standard-normal: -0.032562 (n=64)
+2025-11-08 17:09:34,785 - Testbed - INFO - Gen 844: Target loss 0.005 reached (0.0047). Stopping training.
+2025-11-08 17:09:35,084 - Testbed - INFO - Eval Loss: 0.0392, Acc: 0.9832, Ticks: 8, Per-position Acc: [1.        1.        1.        0.9326172]

@@ -1,0 +1,2 @@
+Gen 0: Loss 3.8709, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.00, Avg noise 0.0500, Noise mult 1.000
+Eval Loss: 1.5247, Acc: 0.4419, Ticks: 8, Per-position Acc: [0.5205078  0.3251953  0.43847656 0.48339844]

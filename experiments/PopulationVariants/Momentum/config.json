@@ -1,0 +1,287 @@
+{
+    "task": "parity",
+    "n_neurons": 64,
+    "input_dim": 1,
+    "output_dim": 1,
+    "kv_dim": 16,
+    "num_heads": 4,
+    "history_len": 5,
+    "history_clear_mode": "per_sequence",
+    "kv_clear_mode": "per_timestep",
+    "seed": 1,
+    "seq_len": 4,
+    "ticks_per_step": 8,
+    "generations": 5000,
+    "population_size": 64,
+    "noise_scale": 0.05,
+    "damp_factor": 0.95,
+    "learning_rate": 0.03,
+    "batch_size": 8,
+    "gradient_recombination": "standard",
+    "top_k_frac": 0.5,
+    "target_loss": 0.005,
+    "final_loss": 0.005,
+    "adaptive_mode": "stop_training",
+    "min_ticks": 2,
+    "max_seq_len": 16,
+    "seq_len_step": 1,
+    "checkpoint_freq": 10,
+    "population_config": {
+        "adaptive": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        },
+        "rando": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        },
+        "momentum": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 64,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        },
+        "chaotic": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        },
+        "gaussian_mixture": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        },
+        "gradient_scaled": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        },
+        "parameter_aware": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        },
+        "historical_best": {
+            "micro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "trepid": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "standard": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "explorer": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            },
+            "macro": {
+                "normal": 0,
+                "contrarian": 0,
+                "orthogonal": 0,
+                "both": 0
+            }
+        }
+    }
+}

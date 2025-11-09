@@ -1,0 +1,22 @@
+{
+  "sorted_rankings": [
+    {
+      "rank": 1,
+      "archetype": "momentum-standard-normal",
+      "avg_reward": -0.7930665330946794,
+      "max_reward": -0.05371874198317528,
+      "min_reward": -8.577699661254883,
+      "count": 320000,
+      "final_100_avg": -0.4879805393517017
+    }
+  ],
+  "full_data": {
+    "momentum-standard-normal": {
+      "avg_reward": -0.7930665330946794,
+      "max_reward": -0.05371874198317528,
+      "min_reward": -8.577699661254883,
+      "count": 320000,
+      "final_100_avg": -0.4879805393517017
+    }
+  }
+}

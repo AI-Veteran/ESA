@@ -1,0 +1,19 @@
+Gen 0: Loss 3.8514, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.00, Avg noise 0.0500, Noise mult 1.000
+Gen 49: Loss 2.3195, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0250, Noise mult 1.000
+Gen 99: Loss 1.6041, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0257, Noise mult 1.000
+Gen 149: Loss 1.3752, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0321, Noise mult 1.000
+Gen 199: Loss 0.7051, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0500, Noise mult 1.000
+Gen 249: Loss 0.6996, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0437, Noise mult 1.000
+Gen 299: Loss 0.6792, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0185, Noise mult 1.000
+Gen 349: Loss 0.6059, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0118, Noise mult 1.000
+Gen 399: Loss 0.5222, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0110, Noise mult 1.000
+Gen 449: Loss 0.5009, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0106, Noise mult 1.000
+Gen 499: Loss 0.4265, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0100, Noise mult 1.000
+Gen 549: Loss 0.4539, Ticks 8, Seq Len 4, Kept frac 1.00, Damp frac 0.50, Avg noise 0.0101, Noise mult 1.000
+Gen 599: Loss 0.4485, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0100, Noise mult 1.000
+Gen 649: Loss 0.4101, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0096, Noise mult 1.000
+Gen 699: Loss 0.4358, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0100, Noise mult 1.000
+Gen 749: Loss 0.4406, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0100, Noise mult 1.000
+Gen 799: Loss 0.3661, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0092, Noise mult 1.000
+Gen 849: Loss 0.4015, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0096, Noise mult 1.000
+Eval Loss: 0.3500, Acc: 0.7966, Ticks: 8, Per-position Acc: [1.         0.76953125 0.74121094 0.67578125]

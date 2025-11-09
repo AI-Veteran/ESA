@@ -1,0 +1,9 @@
+2025-11-08 16:44:04,786 - Testbed - INFO - Initializing Testbed for task: parity
+2025-11-08 16:44:04,791 - Testbed - INFO - Model initialized with 9713 parameters
+2025-11-08 16:44:04,792 - Testbed - INFO - Output directory: experiments/Experiment_20251108/parity_seq4_ticks8_20251108_164404\
+2025-11-08 16:44:05,937 - Testbed - INFO - 
+Gen 0 - Top 10 Archetypes by Avg Reward:
+2025-11-08 16:44:05,937 - Testbed - INFO -   1. adaptive_light-standard-normal: -3.870855 (n=64)
+2025-11-08 16:44:05,951 - Testbed - INFO - Gen 0: Loss 3.8709, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.00, Avg noise 0.0500, Noise mult 1.000
+2025-11-08 16:44:35,863 - Testbed - INFO - Gen 24: Stop requested during population evaluation. Stopping training.
+2025-11-08 16:44:36,281 - Testbed - INFO - Eval Loss: 1.5247, Acc: 0.4419, Ticks: 8, Per-position Acc: [0.5205078  0.3251953  0.43847656 0.48339844]

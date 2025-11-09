@@ -1,0 +1,9 @@
+{
+    "task": "parity",
+    "input_dim": 1,
+    "output_dim": 1,
+    "n_neurons": 64,
+    "kv_dim": 16,
+    "num_heads": 4,
+    "ticks_per_step": 2
+}

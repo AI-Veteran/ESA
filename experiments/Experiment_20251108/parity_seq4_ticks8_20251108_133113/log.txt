@@ -1,0 +1,27 @@
+Gen 0: Loss 3.8514, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.00, Avg noise 0.0500, Noise mult 1.000
+Gen 49: Loss 2.4140, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0258, Noise mult 1.000
+Gen 99: Loss 1.7549, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0254, Noise mult 1.000
+Gen 149: Loss 1.2878, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0336, Noise mult 1.000
+Gen 199: Loss 0.9155, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0489, Noise mult 1.000
+Gen 249: Loss 0.7205, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0477, Noise mult 1.000
+Gen 299: Loss 0.6706, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0254, Noise mult 1.000
+Gen 349: Loss 0.5756, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0123, Noise mult 1.000
+Gen 399: Loss 0.5255, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0110, Noise mult 1.000
+Gen 449: Loss 0.5434, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0111, Noise mult 1.000
+Gen 499: Loss 0.4923, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0107, Noise mult 1.000
+Gen 549: Loss 0.4823, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0105, Noise mult 1.000
+Gen 599: Loss 0.4695, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0104, Noise mult 1.000
+Gen 649: Loss 0.4923, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0105, Noise mult 1.000
+Gen 699: Loss 0.4136, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0098, Noise mult 1.000
+Gen 749: Loss 0.3604, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.51, Avg noise 0.0091, Noise mult 1.000
+Gen 799: Loss 0.3318, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0087, Noise mult 1.000
+Gen 849: Loss 0.2924, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0084, Noise mult 1.000
+Gen 899: Loss 0.2437, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0077, Noise mult 1.000
+Gen 949: Loss 0.1311, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0058, Noise mult 1.000
+Gen 999: Loss 0.1105, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0057, Noise mult 1.000
+Gen 1049: Loss 0.1222, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0062, Noise mult 1.000
+Gen 1099: Loss 0.0311, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.51, Avg noise 0.0044, Noise mult 1.000
+Gen 1149: Loss 0.0634, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.49, Avg noise 0.0062, Noise mult 1.000
+Gen 1199: Loss 0.0708, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0043, Noise mult 1.000
+Gen 1249: Loss 0.1127, Ticks 8, Seq Len 4, Kept frac 0.99, Damp frac 0.50, Avg noise 0.0052, Noise mult 1.000
+Eval Loss: 0.0005, Acc: 1.0000, Ticks: 8, Per-position Acc: [1. 1. 1. 1.]
